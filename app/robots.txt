@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /settings
+Disallow: /notifications
+Disallow: /onboarding
+
+Sitemap: https://iamcockroach.com/sitemap.xml
