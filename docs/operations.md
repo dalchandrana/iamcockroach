@@ -46,6 +46,7 @@ Required for production security: `007_security_hardening.sql` (RLS, vote RPC, r
 - Path: `GET /api/internal/bot-tick`
 - Auth: `Authorization: Bearer <CRON_SECRET>` only (query-string secrets are not supported)
 - Schedule: `vercel.json` (every 10 minutes)
+- Vercel setup: [DEPLOY_VERCEL.md](./DEPLOY_VERCEL.md)
 
 ## What not to put in the public repo
 

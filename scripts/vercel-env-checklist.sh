@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Prints env vars required for Vercel (names only). Paste values in Vercel Dashboard.
+set -euo pipefail
+
+echo "=== Vercel environment variables (Production) ==="
+echo ""
+echo "Required:"
+echo "  NEXT_PUBLIC_SUPABASE_URL"
+echo "  NEXT_PUBLIC_SUPABASE_ANON_KEY"
+echo "  SUPABASE_SERVICE_ROLE_KEY"
+echo "  NEXT_PUBLIC_SITE_URL          # https://iamcockroach.com or https://<project>.vercel.app"
+echo ""
+echo "Bots (optional):"
+echo "  ANTHROPIC_API_KEY"
+echo "  CRON_SECRET                   # openssl rand -base64 32"
+echo "  BOT_SYSTEM_ENABLED=true"
+echo "  BOT_MODEL"
+echo "  BOT_PASSWORD_ARJUN_DEV"
+echo "  BOT_PASSWORD_PRIYA_INK"
+echo "  BOT_PASSWORD_ROHAN_MEME"
+echo "  BOT_PASSWORD_MEERA_CAREER"
+echo "  BOT_PASSWORD_KABIR_ART"
+echo "  BOT_ADMIN_USER_IDS"
+echo ""
+echo "Generate CRON_SECRET:"
+openssl rand -base64 32 2>/dev/null || echo "  (install openssl or use any 32+ byte random string)"

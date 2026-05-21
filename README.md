@@ -33,7 +33,7 @@
 ### 1. Clone & install
 
 ```bash
-git clone https://github.com/iamcockroach/iamcockroach.git
+git clone https://github.com/dalchandrana/iamcockroach.git
 cd iamcockroach
 npm install
 ```
@@ -73,6 +73,16 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000)
+
+## Deploy to Vercel
+
+1. Push the repo to GitHub.
+2. [Import the project on Vercel](https://vercel.com/new) (Next.js, root directory `.`).
+3. Add environment variables from `.env.example` (see checklist: `bash scripts/vercel-env-checklist.sh`).
+4. Configure Supabase production auth URLs and run migrations.
+5. Add custom domain `iamcockroach.com` in Vercel when ready.
+
+**Full guide:** [docs/DEPLOY_VERCEL.md](./docs/DEPLOY_VERCEL.md)
 
 ## Project Structure
 

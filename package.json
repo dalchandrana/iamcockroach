@@ -11,7 +11,8 @@
     "start": "next start",
     "lint": "next lint",
     "bots:check": "node scripts/check-bot-setup.mjs",
-    "bots:seed": "tsx scripts/seed-bots-cli.ts"
+    "bots:seed": "tsx scripts/seed-bots-cli.ts",
+    "vercel:env-checklist": "bash scripts/vercel-env-checklist.sh"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.39.0",
